@@ -1,4 +1,4 @@
-[Table of contents](https://github.com/yfuks/42-API-AGGREGATOR/wiki/Table-of-content)
+[Table of contents](https://github.com/yfuks/42-API-AGGREGATOR/wiki/Table-of-contents)
 
 ## With no relations
 - [CAMPUS](Campus)
