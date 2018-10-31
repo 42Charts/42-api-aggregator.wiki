@@ -1,6 +1,6 @@
 # CAMPUS
 
-The purpose of this table is to stock all the campus
+The purpose of this table is to stock all the campus (Paris, Cluj, etc...)
 
 ```mysql
 CAMPUS
