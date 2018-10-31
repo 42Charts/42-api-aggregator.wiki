@@ -1,6 +1,6 @@
 # COALITIONS
 
-The purpose of this table is to stock all coalitions
+The purpose of this table is to stock all coalitions (The Federation, The Alliance, etc...)
 
 ```mysql
 COALITIONS
