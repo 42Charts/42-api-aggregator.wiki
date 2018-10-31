@@ -1,4 +1,4 @@
-[Table of contents](home)
+[Table of contents](table of content)
 
 ## With no relations
 - [CAMPUS](Campus)
