@@ -8,6 +8,7 @@
 ## With relations
 - [ACHIEVEMENTS](Achievements)
 - [HOSTS](Hosts)
+- [ZONES](Zones)
 - [CLUSTERS](Clusters)
 - [ROWS](Rows)
 - [LOCATIONS](Locations)
