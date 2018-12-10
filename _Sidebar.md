@@ -21,5 +21,6 @@
 - [USERSCURSUS](UsersCursus)
 - [USERSPROJECTS](UsersProjects)
 - [USERSQUESTS](UsersQuests)
+- [USERSCOALITIONS](UsersCoalitions)
 - [POOLS](Pools)
 
