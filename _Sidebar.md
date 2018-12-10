@@ -4,6 +4,7 @@
 - [CAMPUS](Campus)
 - [COALITIONS](Coalitions)
 - [CURSUS](Cursus)
+- [APPS](Apps)
 
 ## With relations
 - [ACHIEVEMENTS](Achievements)
