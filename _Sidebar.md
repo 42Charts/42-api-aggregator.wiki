@@ -18,4 +18,5 @@
 - [USERSCAMPUS](UsersCampus)
 - [USERSCURSUS](UsersCursus)
 - [USERSPROJECTS](UsersProjects)
+- [USERSQUESTS](UsersQuests)
 
